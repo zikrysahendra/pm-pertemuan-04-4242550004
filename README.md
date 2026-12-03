@@ -76,4 +76,4 @@ No issues found!
 
 ## 8. Pernyataan Penggunaan AI
 
-AI digunakan sebagai alat bantu untuk memahami konsep pemrograman Dart, menyusun struktur program, dan membantu proses pemeriksaan kode. Implementasi, pengujian, serta verifikasi hasil program dilakukan secara langsung oleh mahasiswa.
+digunakan untuk penulisan source code serta penulisan essai
